@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Goodoofy</title>
+  <style>
+    body {
+      background-color: #006d77; /* سبز کله غازی */
+      color: #edf6f9;
+      font-family: 'Vazirmatn', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    h1 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #ffddd2;
+    }
+    button {
+      background-color: #83c5be;
+      border: none;
+      border-radius: 12px;
+      padding: 15px 30px;
+      margin: 10px;
+      font-size: 1.1rem;
+      color: #006d77;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      background-color: #edf6f9;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎵 بازی Goodoofy 🎵</h1>
+
+  <button onclick="playSound('narmava')">نرم‌آوا</button>
+  <button onclick="playSound('karkoshte')">کارکشته</button>
+  <button onclick="playSound('goodoogoodoo')">گودود گودو</button>
+
+  <audio id="narmava" src="narmava.mp3"></audio>
+  <audio id="karkoshte" src="karkoshte.mp3"></audio>
+  <audio id="goodoogoodoo" src="goodoogoodoo.mp3"></audio>
+
+  <script>
+    function playSound(id) {
+      const audio = document.getElementById(id);
+      audio.currentTime = 0;
+      audio.play();
+    }
+  </script>
+</body>
+</html>
